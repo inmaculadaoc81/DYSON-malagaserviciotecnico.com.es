@@ -1,1 +1,1 @@
-{"name":"dypoint-servicio-tecnico-dyson-malaga","version":"1.0.0","private":true,"engines":{"node":"22.x"},"dependencies":{"nodemailer":"^6.9.16"}}
+{"name":"dypoint-servicio-tecnico-dyson-malaga","version":"1.0.0","private":true,"engines":{"node":"22.x"},"dependencies":{"nodemailer":"^6.9.16","marked":"^15.0.12"}}
